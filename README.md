@@ -8,7 +8,7 @@ Team: Mateo Osorio Delhonte and Priscilla Gyllenskog
 
 ## Run locally from a fresh checkout
 
-1. Install Git and Node.js 24 with npm. Use a GitHub account with access to the private team repository and authenticate Git for HTTPS cloning. If you already downloaded the repository ZIP, extract it and open a terminal in the extracted folder, then start at step 3.
+1. Install Git and Node.js 24 with npm. If you already downloaded the repository ZIP, extract it and open a terminal in the extracted folder, then start at step 3.
 2. Clone the repository and enter its folder.
 
    ```sh
